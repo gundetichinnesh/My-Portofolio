@@ -22,11 +22,11 @@ function App() {
     <>
       <AppBar position="static">
         <Toolbar>
-          <Typography variant="h6">Your Name</Typography>
+          <Typography variant="h6">Chinnesh Gundeti</Typography>
         </Toolbar>
       </AppBar>
       <Container sx={{ marginTop: 4 }}>
-        <Typography variant="h3" gutterBottom>Your Portfolio</Typography>
+        <Typography variant="h3" gutterBottom>My Portfolio</Typography>
 
         <Typography paragraph>
           Hi! I'm a frontend developer passionate about building interactive web apps.
@@ -59,7 +59,7 @@ function App() {
         </Grid>
 
         <Typography variant="h5" gutterBottom sx={{ marginTop: 8 }}>Contact</Typography>
-        <Typography>Email: youremail@example.com</Typography>
+        <Typography>Email: chinneshreddy11@gmail.com</Typography>
       </Container>
     </>
   );
